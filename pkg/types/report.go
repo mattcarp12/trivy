@@ -88,6 +88,7 @@ const (
 	ComplianceAWSCIS14           = Compliance("aws-cis-1.4")
 	ComplianceDockerCIS160       = Compliance("docker-cis-1.6.0")
 	ComplianceEksCIS14           = Compliance("eks-cis-1.4")
+	ComplianceEksCIS18           = Compliance("eks-cis-1.8")
 	ComplianceRke2CIS124         = Compliance("rke2-cis-1.24")
 
 	FormatTable      Format = "table"
@@ -105,6 +106,7 @@ var BuiltInK8sCompliances = []string{
 	ComplianceK8sNsa10,
 	ComplianceK8sCIS123,
 	ComplianceEksCIS14,
+	ComplianceEksCIS18,
 	ComplianceRke2CIS124,
 	ComplianceK8sPSSBaseline01,
 	ComplianceK8sPSSRestricted01,
@@ -137,6 +139,7 @@ var (
 		ComplianceAWSCIS14,
 		ComplianceDockerCIS160,
 		ComplianceEksCIS14,
+		ComplianceEksCIS18,
 		ComplianceRke2CIS124,
 	}
 )
